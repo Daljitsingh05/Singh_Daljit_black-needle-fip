@@ -1,0 +1,15 @@
+@use 'variables' as *;
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: $gray;
+  line-height: 1.6;
+}

@@ -1,0 +1,13 @@
+@use '../base/variables' as *;
+
+.btn {
+  background: $primary;
+  padding: 0.8rem 1.5rem;
+  display: inline-block;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #a63a09;
+}

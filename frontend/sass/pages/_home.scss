@@ -1,0 +1,42 @@
+@use '../base/variables' as *;
+
+section {
+  padding: 5rem 0;
+}
+
+#contact form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #2a2a2a;
+  background-color: #151515;
+  color: $light;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#contact textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+#contact button {
+  width: fit-content;
+  padding: 0.9rem 1.6rem;
+  border: none;
+  border-radius: 8px;
+  background-color: $primary;
+  color: $light;
+  cursor: pointer;
+}
+
+#formMessage {
+  margin-top: 1rem;
+  color: $light;
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Black Needle Tattoo</title>
+
+<link rel="stylesheet" href="css/main.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+<div class="container">
+<h1 class="logo">BLACK NEEDLE</h1>
+
+<nav class="nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="artists.html">Artists</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content">
+<h2 class="hero-title">Ink Your Identity</h2>
+<p class="hero-subtitle">Premium Tattoo Studio • Custom Designs • Professional Artists</p>
+<a href="#contact" class="btn">Book Appointment</a>
+</div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section>
+<div class="container">
+<h2>About Us</h2>
+<p>
+Black Needle is a modern tattoo studio focused on high-quality custom designs,
+clean work environment, and professional artistry. Our artists specialize in
+realism, fine-line, and traditional tattoos.
+</p>
+</div>
+</section>
+
+<!-- ARTISTS -->
+<section>
+<div class="container">
+<h2>Featured Artists</h2>
+<p>Meet our experienced artists who bring your ideas to life.</p>
+
+<div id="artistContainer" class="artist-grid"></div>
+
+<a href="artists.html" class="btn" style="margin-top:20px;">View All Artists</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section>
+<div class="container">
+<h2>Our Services</h2>
+
+<div class="artist-grid">
+
+<div class="artist-card">
+<h3>Custom Tattoos</h3>
+<p>Unique designs tailored to your personality and style.</p>
+</div>
+
+<div class="artist-card">
+<h3>Cover Up</h3>
+<p>Transform old tattoos into fresh and modern artwork.</p>
+</div>
+
+<div class="artist-card">
+<h3>Consultation</h3>
+<p>Discuss your ideas with our expert tattoo artists.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2>Book Appointment</h2>
+<p>Fill out the form below and we will contact you shortly.</p>
+
+<form id="contactForm">
+<input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<textarea name="message" placeholder="Describe your tattoo idea"></textarea>
+<button type="submit">Send Request</button>
+</form>
+
+<p id="formMessage"></p>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container">
+<p>© 2026 Black Needle Tattoo Studio</p>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/artists.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/contact.js"></script>
+
+</body>
+</html>
